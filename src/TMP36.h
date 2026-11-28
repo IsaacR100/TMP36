@@ -33,11 +33,9 @@ class TMP36
     float getTempK();
   private:
     uint8_t _pin;
-    uint8_t _value;
     float _aref;
     float _voltage;
     float _tempC;
-    float _tempF; 
     void getValues();
 };
 
